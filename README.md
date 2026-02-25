@@ -1,2 +1,28 @@
-# OpenHouse
-OpenHouse é uma aplicação Full Stack desenvolvida para auxiliar no gerenciamento de casas compartilhadas, permitindo controle de despesas, divisão de contas, tarefas domésticas e organização entre moradores.  Stack:  Backend: C# / .NET Web API  Frontend: Vue.js ou React  Banco: PostgreSQL / SQL Server  Autenticação: JWT
+# OpenHouse🌈
+
+Uma aplicação Full Stack para gestão de casas compartilhadas — controle de despesas, divisão de contas e organização entre moradores.
+
+---
+
+## 📍 Funcionalidades
+
+- Cadastro e login de moradores
+- Registro de despesas
+- Rateio automático
+- Dashboard com status das contas
+
+---
+
+## 🛠️ Stack Tecnológica
+
+**Backend:** C# / .NET  
+**Frontend:** React (ou Vue, dependendo do que escolher)  
+**Banco:** PostgreSQL / SQL Server  
+**Autenticação:** JWT  
+**Documentação:** Swagger
+
+---
+
+## 🚀 Como rodar localmente
+
+### Backend
