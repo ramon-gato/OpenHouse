@@ -1,4 +1,4 @@
-# OpenHouse🌈
+# OpenHouse
 
 Uma aplicação Full Stack para gestão de casas compartilhadas — controle de despesas, divisão de contas e organização entre moradores.
 
