@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "OpenHouse.Infrastructure/1.0.0": {
+        "dependencies": {
+          "OpenHouse.Core": "1.0.0"
+        },
+        "runtime": {
+          "OpenHouse.Infrastructure.dll": {}
+        }
+      },
+      "OpenHouse.Core/1.0.0": {
+        "runtime": {
+          "OpenHouse.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OpenHouse.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OpenHouse.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

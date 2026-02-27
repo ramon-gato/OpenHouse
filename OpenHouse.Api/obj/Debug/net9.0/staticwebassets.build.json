@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "DVBnkOw5fNM3ENUwCVrH0rSqyo0+j/VkV5zA0/2md68=",
+  "Source": "OpenHouse.Api",
+  "BasePath": "_content/OpenHouse.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

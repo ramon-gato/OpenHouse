@@ -1,0 +1,12 @@
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\bin\Debug\net9.0\OpenHouse.Core.deps.json
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\bin\Debug\net9.0\OpenHouse.Core.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\bin\Debug\net9.0\OpenHouse.Core.pdb
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.AssemblyInfoInputs.cache
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.AssemblyInfo.cs
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.csproj.CoreCompileInputs.cache
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.sourcelink.json
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\refint\OpenHouse.Core.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\OpenHouse.Core.pdb
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Core\obj\Debug\net9.0\ref\OpenHouse.Core.dll

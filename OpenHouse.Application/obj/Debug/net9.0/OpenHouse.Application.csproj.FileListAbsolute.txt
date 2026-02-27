@@ -1,0 +1,16 @@
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\bin\Debug\net9.0\OpenHouse.Application.deps.json
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\bin\Debug\net9.0\OpenHouse.Application.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\bin\Debug\net9.0\OpenHouse.Application.pdb
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\bin\Debug\net9.0\OpenHouse.Core.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\bin\Debug\net9.0\OpenHouse.Core.pdb
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.csproj.AssemblyReference.cache
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.AssemblyInfoInputs.cache
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.AssemblyInfo.cs
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.csproj.CoreCompileInputs.cache
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.sourcelink.json
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHous.00E8B367.Up2Date
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\refint\OpenHouse.Application.dll
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\OpenHouse.Application.pdb
+C:\Users\ramon\OneDrive\Área de Trabalho\OpenHouse\OpenHouse\OpenHouse.Application\obj\Debug\net9.0\ref\OpenHouse.Application.dll
